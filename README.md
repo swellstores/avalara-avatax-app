@@ -272,3 +272,7 @@ Tests run in the Cloudflare Workers runtime. Unit tests mock `fetch` by AvaTax e
 
 To try it end to end, use an AvaTax sandbox account, set its credentials in the test environment, turn AvaTax on in
 **Settings → Taxes**, and add an address to a cart.
+
+## License
+
+MIT. See [LICENSE](LICENSE). Contributions are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md).
