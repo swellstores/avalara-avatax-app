@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.swell.store/setting.json",
   "label": "Avalara AvaTax",
-  "description": "Calculate sales tax with Avalara AvaTax at checkout and record paid orders in AvaTax for filing. In AvaTax, find the account ID and create a license key in Settings → License and API keys; the company code is in Settings → Manage companies. After saving, turn AvaTax on in Settings → Taxes.",
+  "description": "Calculate sales tax with Avalara AvaTax at checkout and record paid orders in AvaTax for filing. After saving, turn AvaTax on in Settings → Taxes.",
   "actions": [
     {
       "id": "test_connection",
@@ -27,7 +27,7 @@
           "value": "production"
         }
       ],
-      "description": "Sandbox accounts work only with Sandbox, production accounts only with Production"
+      "description": "Must match your AvaTax account type"
     },
     {
       "type": "field_row",
@@ -60,7 +60,7 @@
     {
       "type": "field_group",
       "label": "Tax calculation",
-      "description": "Taxes are calculated for carts, orders and subscriptions once the customer has entered an address with a zip code, or a street, city and state. Invoices keep the taxes of their order or subscription.",
+      "description": "Taxes are calculated once the customer enters a zip code, or a street, city and state. Invoices keep the taxes of their order or subscription.",
       "fields": [
         {
           "id": "block_on_failure",
@@ -68,7 +68,7 @@
           "type": "boolean",
           "ui": "toggle",
           "default": true,
-          "description": "When AvaTax can't calculate taxes, reject the cart or order change with an error instead of continuing without tax"
+          "description": "Otherwise the cart or order continues without tax"
         },
         {
           "type": "field_row",
@@ -96,7 +96,7 @@
     {
       "type": "field_group",
       "label": "Recording sales",
-      "description": "Paid orders and invoices are saved in AvaTax as committed sales invoices, with the order number as the document code (invoices get I- in front). Invoices created from an order aren't saved again, since the order already is. Changes and returns update the document; canceling the order voids it.",
+      "description": "Paid orders and invoices are saved as committed sales invoices, coded with the order number (invoices get I- in front). Invoices created from an order aren't saved again. Changes and returns update the document; canceling the order voids it.",
       "fields": [
         {
           "id": "record_sales",
