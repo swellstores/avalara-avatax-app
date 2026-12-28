@@ -79,7 +79,7 @@
               "type": "short_text",
               "default": "P0000000",
               "admin_span": 2,
-              "description": "Used for products without a tax code. Set product codes (tax_code) with Edit products, an import or the API. P0000000 is taxable tangible goods."
+              "description": "Used for products without a tax code. Set a product's code in its AvaTax tax code field, with an import or the API. P0000000 is taxable tangible goods."
             },
             {
               "id": "shipping_tax_code",

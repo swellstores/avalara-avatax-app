@@ -10,7 +10,11 @@
 			"id": "avatax",
 			"type": "tax",
 			"name": "Avalara AvaTax",
-			"description": "Real-time sales tax from Avalara AvaTax"
+			"description": "Real-time sales tax from Avalara AvaTax",
+			"product_tax_code": {
+				"label": "AvaTax tax code",
+				"reference_url": "https://taxcode.avatax.avalara.com/"
+			}
 		}
 	],
 	"support_email": "support@swell.is",
