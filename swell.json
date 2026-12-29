@@ -3,7 +3,7 @@
 	"id": "avatax",
 	"name": "Avalara AvaTax",
 	"type": "integration",
-	"version": "1.0.13",
+	"version": "1.0.14",
 	"permissions": [],
 	"extensions": [
 		{
